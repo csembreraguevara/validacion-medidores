@@ -67,7 +67,7 @@ validacion-medidores/
 pip install -r requirements.txt
 python datos/generar_datos.py     # crea los datos de prueba
 python main.py                    # análisis por consola + reportes en salida/
-streamlit run app.py              # pantalla de consulta
+python -m streamlit run app.py    # pantalla de consulta
 python -m pytest -q               # pruebas
 ```
 
