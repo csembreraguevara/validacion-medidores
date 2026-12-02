@@ -1,0 +1,6 @@
+pandas
+openpyxl
+kanren
+streamlit
+plotly
+pytest
