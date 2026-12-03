@@ -10,7 +10,7 @@ import streamlit as st
 
 from main import procesar, DATOS
 
-# Paleta azul (la misma del dashboard real del proyecto)
+# Paleta de colores azules
 AZUL_OSCURO, AZUL, CELESTE = "#105FAB", "#097DD5", "#3ABFF0"
 px.defaults.color_discrete_sequence = [AZUL_OSCURO, CELESTE, AZUL, "#7CC4F0", "#8A9BB0", "#0B3E73"]
 px.defaults.color_continuous_scale = [[0, "#F5FAFF"], [0.5, CELESTE], [1, AZUL_OSCURO]]
