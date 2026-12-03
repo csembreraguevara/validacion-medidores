@@ -2,7 +2,7 @@
 Genera datos de PRUEBA (ficticios) para el proyecto.
 No contiene datos reales de clientes: suministros 9xxxxxxx, nombres y calles inventados.
 
-Se crean 5 archivos, como en el trabajo real:
+Se crean 5 archivos:
   - apuntador.xlsx      : transcripción de las fotos que el apuntador envía por WhatsApp (fuente prioritaria)
   - sgc.xlsx            : lo que el operario digitó en el SGC (Sistema de Gestión Comercial)
   - padron_capataz.xlsx : padrón físico del capataz, digitado
@@ -82,7 +82,7 @@ def generar():
         if a["SERIE"] not in instaladas and a["SERIE"] not in en_poder and random.random() < 0.97:
             a["ESTADO"] = "DEVUELTO"
 
-    # ── Errores sembrados (los mismos tipos que aparecen en la obra) ──
+    # ── Errores sembrados ──
     sgc[2]["SERIE"] = sgc[2]["SERIE"][:-2] + "ÁA"            # 1) serie mal digitada en SGC
     faltante = sgc.pop(5)                                     # 2) instalación no subida al SGC
     sgc.append({"SUMINISTRO": "90099999", "SERIE": apuntador[40]["SERIE"], "ACTIVIDAD": "A1",
